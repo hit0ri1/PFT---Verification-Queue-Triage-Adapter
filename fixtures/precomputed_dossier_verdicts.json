@@ -1,0 +1,28 @@
+{
+  "dossier_verdicts": [
+    {
+      "task_id": "PFT-QUEUE-APPROVE-001",
+      "verdict": "approve",
+      "reason_codes": [],
+      "evidence_complete": true
+    },
+    {
+      "task_id": "PFT-QUEUE-INVESTIGATE-001",
+      "verdict": "investigate",
+      "reason_codes": ["criterion_mismatch", "possible_duplicate"],
+      "evidence_complete": true
+    },
+    {
+      "task_id": "PFT-QUEUE-BLOCKED-001",
+      "verdict": "reject",
+      "reason_codes": ["trust_blocked", "stale_maintainability"],
+      "evidence_complete": true
+    },
+    {
+      "task_id": "PFT-QUEUE-MISSING-001",
+      "verdict": "investigate",
+      "reason_codes": ["missing_evidence"],
+      "evidence_complete": false
+    }
+  ]
+}

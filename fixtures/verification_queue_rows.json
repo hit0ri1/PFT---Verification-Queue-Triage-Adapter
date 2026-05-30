@@ -1,0 +1,35 @@
+{
+  "queue_rows": [
+    {
+      "queue_id": "vq-approve-001",
+      "task_id": "PFT-QUEUE-APPROVE-001",
+      "submitted_at_utc": "2026-05-29T18:00:00Z",
+      "status": "queued",
+      "task_area": "verification_dossier",
+      "evidence_ref": "fixture://evidence/approve-ready"
+    },
+    {
+      "queue_id": "vq-investigate-001",
+      "task_id": "PFT-QUEUE-INVESTIGATE-001",
+      "submitted_at_utc": "2026-05-28T06:00:00Z",
+      "status": "in_review",
+      "task_area": "reward_evidence",
+      "evidence_ref": "fixture://evidence/investigate"
+    },
+    {
+      "queue_id": "vq-stale-blocked-001",
+      "task_id": "PFT-QUEUE-BLOCKED-001",
+      "submitted_at_utc": "2026-05-21T00:00:00Z",
+      "status": "blocked",
+      "task_area": "validator_reliability",
+      "evidence_ref": "fixture://evidence/stale-blocked"
+    },
+    {
+      "queue_id": "vq-missing-evidence-001",
+      "task_id": "PFT-QUEUE-MISSING-001",
+      "submitted_at_utc": "2026-05-27T00:00:00Z",
+      "status": "needs_evidence",
+      "task_area": "task_contract"
+    }
+  ]
+}
